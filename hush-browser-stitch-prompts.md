@@ -50,22 +50,22 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 1 - Main browser window, sidebar expanded, dark theme.
 
 Left sidebar (264px), top to bottom:
 1. Workspace selector row: small rounded-square workspace icon (sage tint) + "Personal" label + chevron-down, with a "collapse sidebar" icon button on the right.
 2. Compact navigation row: back, forward, reload icon buttons.
-3. "Pinned" section: a 3x2 grid of rounded 40px pinned tab tiles with favicons (Gmail, GitHub, Notion, Figma, Calendar, Spotify). One tile is active with a subtle lighter surface and a thin sage left indicator.
-4. Thin divider, then the regular vertical tabs list (36px rows, favicon + truncated title + hover-only close "x"): "Design systems - Figma", "Pull requests - GitHub", "Inbox (3) - Gmail", "Tailwind CSS docs", "YouTube - Lo-fi mix". The active tab has surface #303034, a sage 2px left bar and primary text.
+3. "Pinned" section: a 3x2 grid of rounded 40px pinned tab tiles with simple generic monochrome glyph favicons (mail, code brackets, notes, pen, calendar, music note) in muted tones. One tile is active with a subtle lighter surface and a thin sage left indicator.
+4. Thin divider, then the regular vertical tabs list (36px rows, favicon + truncated title + hover-only close "x"): "Design notes", "Project board", "Inbox (3)", "Style guide", "Ambient mix". The active tab has surface #303034, a sage 2px left bar and primary text.
 5. A collapsible tab group named "Research" with a small muted sage dot, containing 3 indented tabs.
 6. "+ New Tab" row with a Cmd+T shortcut chip.
 7. Bottom bar pinned to the sidebar bottom: icon buttons for Bookmarks, History, Downloads, Settings, plus a small workspace dot-switcher (3 dots).
 
-Top toolbar (40px, aligned over the content area): centered pill-shaped address bar (radius 10px, surface #222225) with a lock icon, URL "github.com/hush-browser/design-system", and a star (bookmark) icon at the right. Far right: split-view icon, extensions puzzle icon, and a profile avatar circle.
+Top toolbar (40px, aligned over the content area): centered pill-shaped address bar (radius 10px, surface #222225) with a lock icon, URL "example.com/notes/overview", and a star (bookmark) icon at the right. Far right: split-view icon, extensions puzzle icon, and a profile avatar circle.
 
-Main content: a clean GitHub-style repository page (dark) shown inside the rounded viewport card. Chrome is visually quiet, content dominates.
+Main content: a generic placeholder web page (simple article layout: one heading, two short paragraphs, one soft grey image block, plain and uncluttered, clearly NOT styled like any real website or brand) shown inside the rounded viewport card. Chrome is visually quiet, content dominates.
 ```
 
 ---
@@ -86,13 +86,13 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 2 - Same browser window with the sidebar COLLAPSED to a 56px icon rail.
 
 Rail contents, top to bottom: workspace icon, a divider, 6 pinned favicons as 32px rounded tiles (active one highlighted with a soft surface and sage dot), divider, 5 regular tab favicons stacked (active one highlighted), a "+" new tab button, then at the bottom: bookmarks, history, downloads, settings icons, and an "expand sidebar" icon.
 
-Show a tooltip on one hovered favicon: "Pull requests - GitHub" in a small rounded elevated tooltip with the URL in secondary text.
+Show a tooltip on one hovered favicon: "Project board" in a small rounded elevated tooltip with the URL "example.com/board" in secondary text.
 
 The web content viewport expands to fill the freed space. Toolbar stays compact with the address bar centered. Show the sidebar toggle icon in the toolbar with a keyboard hint tooltip "Cmd+B".
 ```
@@ -115,7 +115,7 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 3 - Sidebar in "peek" mode. The sidebar is collapsed, but the user moved the cursor to the left screen edge, so the full 264px sidebar slides over the content as a floating rounded panel (14px radius, 8px margin from window edges, soft shadow, slightly translucent charcoal with subtle backdrop blur).
 
@@ -140,7 +140,7 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 4 - New Tab page, sidebar expanded, active tab titled "New Tab".
 
@@ -170,12 +170,12 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
-FRAME 5 - The address bar is focused and expanded (width 640px) with a sage focus ring (1.5px). The user typed "figma auto la".
+FRAME 5 - The address bar is focused and expanded (width 640px) with a sage focus ring (1.5px). The user typed "design auto la".
 
 A rounded dropdown panel (14px radius, elevated surface) appears below with grouped results:
-- Top row: search suggestion "figma auto layout" with a search icon and an "Enter" chip.
+- Top row: search suggestion "design auto layout" with a search icon and an "Enter" chip.
 - "Open tabs" section: 1 result with a "Switch to tab" label chip.
 - "Bookmarks" section: 1 result with a star icon.
 - "History" section: 2 results with a clock icon and visit times.
@@ -201,7 +201,7 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 6 - Workspace switcher open from the sidebar's top selector.
 
@@ -228,7 +228,7 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 7 - "Create workspace" modal centered over the dimmed browser window.
 
@@ -253,9 +253,9 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
-FRAME 8 - Right-click context menu on the tab "Pull requests - GitHub" in the expanded sidebar.
+FRAME 8 - Right-click context menu on the tab "Project board" in the expanded sidebar.
 
 Show a rounded context menu (14px radius, 240px wide, 6px padding) with 36px-tall items using Lucide icons and right-aligned shortcut chips:
 Pin tab, Add to group >, Move to workspace >, Open in split view, Duplicate, Mute tab, Reload, divider, Copy link, Bookmark tab, divider, Close tab (Cmd+W), Close other tabs, Close tabs below.
@@ -280,12 +280,12 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 9 - Sidebar showing tab groups and an active drag-and-drop interaction.
 
 Groups: "Research" (expanded, 4 tabs, sage dot), "Trip Planning" (collapsed, shows a count badge "5" and stacked favicons), "Reading list" (collapsed).
-A tab "Tailwind CSS docs" is being dragged: it appears as a slightly raised, lifted card with a subtle shadow and a 2-degree tilt, following the cursor, with a ghost placeholder gap in its original position. A sage 2px insertion line indicates the drop target inside the "Research" group, and the group header has a faint sage outline. Also show a drag-to-pin drop zone highlighted in the pinned grid area with the label "Drop to pin". Web content visible in the viewport.
+A tab "Style guide" is being dragged: it appears as a slightly raised, lifted card with a subtle shadow and a 2-degree tilt, following the cursor, with a ghost placeholder gap in its original position. A sage 2px insertion line indicates the drop target inside the "Research" group, and the group header has a faint sage outline. Also show a drag-to-pin drop zone highlighted in the pinned grid area with the label "Drop to pin". Web content visible in the viewport.
 ```
 
 ---
@@ -306,11 +306,11 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 10 - Split view with two web pages side by side.
 
-The viewport is divided into two rounded cards with an 8px gap and a draggable divider handle in the middle (small pill-shaped grip, sage on hover). Left pane: a Figma design file page. Right pane: a documentation page. The active pane has a subtle 1px sage border. Each pane has a slim 28px header with favicon, title, and small icons for swap panes, close split, and options.
+The viewport is divided into two rounded cards with an 8px gap and a draggable divider handle in the middle (small pill-shaped grip, sage on hover). Left pane: a generic design-notes page (simple grey blocks and headings). Right pane: a generic article page. The active pane has a subtle 1px sage border. Each pane has a slim 28px header with favicon, title, and small icons for swap panes, close split, and options.
 In the sidebar, the two tabs in the split are visually linked: grouped with a small "split" icon bracket and both highlighted. In the toolbar, the split-view button is active (sage tint) and a small popover shows layout options: vertical split, horizontal split, 2x2 grid, with vertical selected.
 ```
 
@@ -332,9 +332,9 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
-FRAME 11 - Split view in a 2x2 grid layout with 4 panes (GitHub, Figma, Gmail, Linear) separated by 8px gaps, each pane a rounded card with a slim header. The top-right pane is active with a sage outline. Show the dividers' drag handles at the intersections. The sidebar is collapsed to the 56px icon rail to maximize space.
+FRAME 11 - Split view in a 2x2 grid layout with 4 panes (generic placeholder pages: an article, an image gallery, a mail-style list, a task board; no real brands) separated by 8px gaps, each pane a rounded card with a slim header. The top-right pane is active with a sage outline. Show the dividers' drag handles at the intersections. The sidebar is collapsed to the 56px icon rail to maximize space.
 ```
 
 ---
@@ -355,7 +355,7 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 12 - Bookmarks panel slides out from the sidebar as a 320px rounded floating panel next to the expanded sidebar.
 
@@ -380,7 +380,7 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 13 - History panel as a 320px rounded floating panel beside the expanded sidebar.
 
@@ -405,7 +405,7 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 14 - Downloads popover anchored to the Downloads icon at the bottom of the expanded sidebar, opening upward.
 
@@ -435,11 +435,11 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 15 - Site information popover opened from the lock icon in the address bar.
 
-Rounded popover (320px, 14px radius) with: a header showing favicon, "github.com", and a "Connection is secure" row with a sage shield-check icon. Sections: "Permissions" with toggle rows (Camera - blocked, Microphone - ask, Notifications - allowed, Location - ask), each with a Lucide icon and a small select control. Then rows: "Cookies and site data" with a chevron, "Tracking protection: On" with a toggle, "Reader mode" row. Footer: "Site settings" ghost link. The expanded sidebar and a web page are visible behind it.
+Rounded popover (320px, 14px radius) with: a header showing favicon, "example.com", and a "Connection is secure" row with a sage shield-check icon. Sections: "Permissions" with toggle rows (Camera - blocked, Microphone - ask, Notifications - allowed, Location - ask), each with a Lucide icon and a small select control. Then rows: "Cookies and site data" with a chevron, "Tracking protection: On" with a toggle, "Reader mode" row. Footer: "Site settings" ghost link. The expanded sidebar and a web page are visible behind it.
 ```
 
 ---
@@ -460,7 +460,7 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 16 - Command palette overlay (Cmd+K) centered over the dimmed browser window.
 
@@ -485,7 +485,7 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 17 - A "Keyboard shortcuts" modal (720px wide, 14px radius) over the dimmed browser window, with a two-column grid grouped into sections: Tabs (new tab, close tab, reopen closed tab, next/previous tab, pin tab), Navigation (focus address bar, back, forward, reload), Sidebar and Workspaces (toggle sidebar Cmd+B, switch workspace Ctrl+1-4, new workspace), Split view (open split, swap panes, close split), General (command palette, find, zoom, settings). Shortcuts are displayed as small monospace keycap chips. Include a search field at the top and a "Customize" button.
 ```
@@ -508,7 +508,7 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 18 - Settings opened as an internal browser page (URL "hush://settings/appearance") in the viewport, sidebar expanded.
 
@@ -533,9 +533,9 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
-FRAME 19 - Same layout as the default main window (expanded sidebar, workspace selector "Personal", pinned grid, vertical tabs, "Research" group, bottom actions, centered address bar, a clean documentation website in the viewport) rendered in the LIGHT theme. Keep it warm, soft and low-contrast; no pure white chrome, no heavy shadows. Active tab is white with a hairline border and a sage left indicator.
+FRAME 19 - Same layout as the default main window (expanded sidebar, workspace selector "Personal", pinned grid, vertical tabs, "Research" group, bottom actions, centered address bar, a generic placeholder article page in the viewport) rendered in the LIGHT theme. Keep it warm, soft and low-contrast; no pure white chrome, no heavy shadows. Active tab is white with a hairline border and a sage left indicator.
 ```
 
 ---
@@ -556,7 +556,7 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 20 - Responsive behavior at a narrower desktop window width (1024x720, override the 1440x900 size for this frame).
 
@@ -581,7 +581,7 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 21 - Elegant empty states in the sidebar and viewport of a freshly created workspace called "Reading".
 
@@ -606,7 +606,7 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
 FRAME 22 - Hovering a tab in the expanded sidebar reveals a floating tab preview card (260px wide, 14px radius, elevated surface) to the right of the sidebar: a thumbnail screenshot of the page (16:10, rounded 8px), the page title, the full URL in secondary text, and a status row ("Playing audio" with a speaker icon, "Memory 84 MB"). In the sidebar, show tab states in the list: active, hovered, loading (small sage spinner replacing the favicon), audio playing (small speaker icon), muted, unread notification dot, and a suspended tab (title dimmed to tertiary with a moon icon).
 ```
@@ -629,9 +629,9 @@ DESIGN SYSTEM
 - Spacing: 4px grid. Sidebar width 264px expanded, 56px collapsed. Top toolbar height 40px. Tab row height 36px.
 - Tabs are VERTICAL in the left sidebar. There is NO horizontal tab strip.
 - The web content viewport floats as a rounded card inside the charcoal window frame with an 8px gap, so browser chrome feels subtle and content gets maximum space.
-- Use realistic placeholder content, no lorem ipsum. This is a native desktop application window, not a webpage: no hero section, no marketing copy.
+- Use realistic generic placeholder content, no lorem ipsum. Show exactly ONE browser window filling the whole frame; never nest a browser inside another browser or device frame. Any website shown in the viewport must be a generic, simple, uncluttered placeholder page that does NOT resemble or imitate any real website, brand or app (no look-alikes of any known site), and must never be styled as part of the browser UI (no dashboards, stat cards or charts inside the viewport unless the frame explicitly asks for it). This is a native desktop application window, not a webpage: no hero section, no marketing copy.
 
-FRAME 23 - Design system reference board for the "Hush" browser (this one is NOT a browser window; use a dark charcoal canvas). Show neatly organized sections: color palette swatches (dark and light) with hex codes; typography scale (Inter sizes 11-24); a Lucide-style icon set grid (about 40 icons used in the browser: back, forward, reload, lock, star, split, sidebar, folder, pin, download, history, settings, plus, x, search, workspace, etc.); component states for sidebar tab rows (default, hover, active, loading, audio, suspended); pinned tile; workspace row; buttons (primary sage, secondary, ghost, icon); inputs and address bar (default, focused); toggles; segmented control; tooltip; context menu item; popover surface; keyboard shortcut chip; radius, spacing and elevation tokens. Clean documentation style, generous spacing. Ignore the "traffic-light window controls" and "browser window" instructions for this frame.
+FRAME 23 - Design system reference board for the "Hush" browser (this one is NOT a browser window; use a dark charcoal canvas). Show neatly organized sections: color palette swatches (dark and light) with hex codes; typography scale (Inter sizes 11-24); a Lucide-style icon set grid (about 40 icons used in the browser: back, forward, reload, lock, star, split, sidebar, folder, pin, download, history, settings, plus, x, search, workspace, etc.); component states for sidebar tab rows (default, hover, active, loading, audio, suspended); pinned tile; workspace row; buttons (primary sage, secondary, ghost, icon); inputs and address bar (default, focused); toggles; segmented control; tooltip; context menu item; popover surface; keyboard shortcut chip; radius, spacing and elevation tokens. Clean documentation style, generous spacing. Ignore the "traffic-light window controls", "browser window" and "exactly ONE browser window" instructions for this frame.
 ```
 
 ---
